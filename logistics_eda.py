@@ -1,9 +1,3 @@
-"""Week 2: EDA of the USAID SCMS delivery history (10,324 order lines).
-
-Usage:  python logistics_eda.py SCMS_Delivery_History_Dataset.csv
-Output: eight figures in figs/ and summary tables on screen.
-"""
-# === load
 import sys, os
 import numpy as np                      # numeric operations
 import pandas as pd                     # tables, grouping, dates
